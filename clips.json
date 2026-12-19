@@ -1,11 +1,17 @@
 {
-  "generated": "2026-12-19T20:34:27.067Z",
+  "generated": "2026-12-19T23:34:10.164Z",
   "clips": {
+    "ankle_circles": {
+      "seconds": 60,
+      "repSeconds": 12,
+      "mirror": false,
+      "mb": 1.66
+    },
     "ankle_pumps": {
       "seconds": 60,
       "repSeconds": 4,
       "mirror": false,
-      "mb": 1.44
+      "mb": 1.5
     },
     "biceps_curl": {
       "seconds": 60,
@@ -17,19 +23,61 @@
       "seconds": 60,
       "repSeconds": 6,
       "mirror": false,
-      "mb": 1.9
+      "mb": 2.03
+    },
+    "glute_squeeze": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": false,
+      "mb": 1.05
+    },
+    "heel_digs": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": false,
+      "mb": 1.24
     },
     "heel_slides": {
       "seconds": 60,
       "repSeconds": 6,
       "mirror": true,
-      "mb": 1.72
+      "mb": 1.79
+    },
+    "lying_march": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": false,
+      "mb": 1.74
+    },
+    "pelvic_tilt": {
+      "seconds": 63,
+      "repSeconds": 7,
+      "mirror": false,
+      "mb": 1.42
+    },
+    "quad_sets": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": false,
+      "mb": 1.27
     },
     "shoulder_shrugs": {
       "seconds": 60,
       "repSeconds": 5,
       "mirror": false,
       "mb": 1.26
+    },
+    "straight_leg_raise": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": true,
+      "mb": 1.76
+    },
+    "tummy_brace": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": false,
+      "mb": 1.16
     }
   }
 }
