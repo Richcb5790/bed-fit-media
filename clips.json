@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-19T20:34:27.067Z",
+  "clips": {
+    "ankle_pumps": {
+      "seconds": 60,
+      "repSeconds": 4,
+      "mirror": false,
+      "mb": 1.44
+    },
+    "biceps_curl": {
+      "seconds": 60,
+      "repSeconds": 5,
+      "mirror": false,
+      "mb": 1.95
+    },
+    "glute_bridge": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": false,
+      "mb": 1.9
+    },
+    "heel_slides": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": true,
+      "mb": 1.72
+    },
+    "shoulder_shrugs": {
+      "seconds": 60,
+      "repSeconds": 5,
+      "mirror": false,
+      "mb": 1.26
+    }
+  }
+}
