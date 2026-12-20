@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T00:23:48.107Z",
+  "generated": "2026-12-20T01:50:34.016Z",
   "clips": {
     "ankle_circles": {
       "seconds": 60,
@@ -31,17 +31,35 @@
       "mirror": false,
       "mb": 1.76
     },
+    "chest_opener": {
+      "seconds": 63,
+      "repSeconds": 9,
+      "mirror": false,
+      "mb": 0.93
+    },
     "chest_press": {
       "seconds": 60,
       "repSeconds": 5,
       "mirror": false,
       "mb": 2.14
     },
+    "chin_tuck": {
+      "seconds": 67.2,
+      "repSeconds": 8.4,
+      "mirror": false,
+      "mb": 1.24
+    },
     "count_breathing": {
       "seconds": 63.599999999999994,
       "repSeconds": 10.6,
       "mirror": false,
       "mb": 1.31
+    },
+    "cross_body_stretch": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": true,
+      "mb": 1.27
     },
     "glute_bridge": {
       "seconds": 60,
@@ -85,11 +103,41 @@
       "mirror": false,
       "mb": 1.95
     },
+    "leg_slide_out": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": true,
+      "mb": 1.3
+    },
     "lying_march": {
       "seconds": 64,
       "repSeconds": 8,
       "mirror": false,
       "mb": 1.74
+    },
+    "neck_press_back": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": false,
+      "mb": 1.21
+    },
+    "neck_press_front": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": false,
+      "mb": 1.26
+    },
+    "neck_press_side": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": true,
+      "mb": 1.09
+    },
+    "overhead_press": {
+      "seconds": 60,
+      "repSeconds": 5,
+      "mirror": false,
+      "mb": 2.86
     },
     "pelvic_tilt": {
       "seconds": 63,
@@ -120,6 +168,12 @@
       "repSeconds": 5,
       "mirror": false,
       "mb": 1.26
+    },
+    "snow_angels": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": false,
+      "mb": 1.73
     },
     "straight_leg_raise": {
       "seconds": 60,
