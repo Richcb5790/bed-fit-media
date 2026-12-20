@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T23:34:10.164Z",
+  "generated": "2026-12-20T00:23:48.107Z",
   "clips": {
     "ankle_circles": {
       "seconds": 60,
@@ -13,11 +13,35 @@
       "mirror": false,
       "mb": 1.5
     },
+    "belly_breathing": {
+      "seconds": 63,
+      "repSeconds": 9,
+      "mirror": false,
+      "mb": 1.41
+    },
     "biceps_curl": {
       "seconds": 60,
       "repSeconds": 5,
       "mirror": false,
       "mb": 1.95
+    },
+    "chest_fly": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": false,
+      "mb": 1.76
+    },
+    "chest_press": {
+      "seconds": 60,
+      "repSeconds": 5,
+      "mirror": false,
+      "mb": 2.14
+    },
+    "count_breathing": {
+      "seconds": 63.599999999999994,
+      "repSeconds": 10.6,
+      "mirror": false,
+      "mb": 1.31
     },
     "glute_bridge": {
       "seconds": 60,
@@ -43,6 +67,24 @@
       "mirror": true,
       "mb": 1.79
     },
+    "knee_fallout": {
+      "seconds": 60,
+      "repSeconds": 10,
+      "mirror": false,
+      "mb": 1.45
+    },
+    "knee_sways": {
+      "seconds": 60,
+      "repSeconds": 12,
+      "mirror": false,
+      "mb": 1.58
+    },
+    "lateral_raise": {
+      "seconds": 61.599999999999994,
+      "repSeconds": 5.6,
+      "mirror": false,
+      "mb": 1.95
+    },
     "lying_march": {
       "seconds": 64,
       "repSeconds": 8,
@@ -61,6 +103,18 @@
       "mirror": false,
       "mb": 1.27
     },
+    "serratus_punch": {
+      "seconds": 60,
+      "repSeconds": 5,
+      "mirror": false,
+      "mb": 1.37
+    },
+    "shoulder_rolls": {
+      "seconds": 60,
+      "repSeconds": 5,
+      "mirror": false,
+      "mb": 1.39
+    },
     "shoulder_shrugs": {
       "seconds": 60,
       "repSeconds": 5,
@@ -72,6 +126,12 @@
       "repSeconds": 6,
       "mirror": true,
       "mb": 1.76
+    },
+    "triceps_press": {
+      "seconds": 60,
+      "repSeconds": 5,
+      "mirror": false,
+      "mb": 2.02
     },
     "tummy_brace": {
       "seconds": 64,
