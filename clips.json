@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T01:50:34.016Z",
+  "generated": "2026-12-20T04:42:57.155Z",
   "clips": {
     "ankle_circles": {
       "seconds": 60,
@@ -24,6 +24,12 @@
       "repSeconds": 5,
       "mirror": false,
       "mb": 1.95
+    },
+    "biceps_stretch": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": false,
+      "mb": 1.48
     },
     "chest_fly": {
       "seconds": 60,
@@ -61,6 +67,12 @@
       "mirror": true,
       "mb": 1.27
     },
+    "fist_and_spread": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": false,
+      "mb": 1.77
+    },
     "glute_bridge": {
       "seconds": 60,
       "repSeconds": 6,
@@ -84,6 +96,12 @@
       "repSeconds": 6,
       "mirror": true,
       "mb": 1.79
+    },
+    "heel_toe_raises": {
+      "seconds": 64,
+      "repSeconds": 6.4,
+      "mirror": false,
+      "mb": 2.44
     },
     "knee_fallout": {
       "seconds": 60,
@@ -151,6 +169,18 @@
       "mirror": false,
       "mb": 1.27
     },
+    "scapular_squeeze": {
+      "seconds": 63,
+      "repSeconds": 7,
+      "mirror": false,
+      "mb": 1.4
+    },
+    "seated_knee_extension": {
+      "seconds": 63,
+      "repSeconds": 7,
+      "mirror": true,
+      "mb": 1.49
+    },
     "serratus_punch": {
       "seconds": 60,
       "repSeconds": 5,
@@ -192,6 +222,24 @@
       "repSeconds": 8,
       "mirror": false,
       "mb": 1.16
+    },
+    "upper_back_hug": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": false,
+      "mb": 1.4
+    },
+    "wrist_bends": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": false,
+      "mb": 1.8
+    },
+    "wrist_circles": {
+      "seconds": 60,
+      "repSeconds": 10,
+      "mirror": false,
+      "mb": 2.63
     }
   }
 }
