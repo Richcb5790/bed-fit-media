@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T18:45:59.154Z",
+  "generated": "2026-12-20T21:11:18.931Z",
   "clips": {
     "ankle_circles": {
       "seconds": 60,
@@ -37,6 +37,12 @@
       "mirror": false,
       "mb": 1.48
     },
+    "butterfly_stretch": {
+      "seconds": 60,
+      "repSeconds": 10,
+      "mirror": false,
+      "mb": 1.43
+    },
     "chest_fly": {
       "seconds": 60,
       "repSeconds": 6,
@@ -73,6 +79,12 @@
       "mirror": true,
       "mb": 1.27
     },
+    "figure_four": {
+      "seconds": 60,
+      "repSeconds": 10,
+      "mirror": true,
+      "mb": 1.1
+    },
     "fist_and_spread": {
       "seconds": 60,
       "repSeconds": 6,
@@ -90,6 +102,12 @@
       "repSeconds": 8,
       "mirror": false,
       "mb": 1.05
+    },
+    "hamstring_stretch": {
+      "seconds": 60,
+      "repSeconds": 10,
+      "mirror": true,
+      "mb": 2.14
     },
     "heel_digs": {
       "seconds": 64,
@@ -114,6 +132,12 @@
       "repSeconds": 10,
       "mirror": false,
       "mb": 1.45
+    },
+    "knee_hug": {
+      "seconds": 60,
+      "repSeconds": 10,
+      "mirror": true,
+      "mb": 1.89
     },
     "knee_squeeze": {
       "seconds": 64,
@@ -234,6 +258,18 @@
       "repSeconds": 6,
       "mirror": true,
       "mb": 1.76
+    },
+    "towel_calf_stretch": {
+      "seconds": 63,
+      "repSeconds": 9,
+      "mirror": true,
+      "mb": 1.83
+    },
+    "towel_raise": {
+      "seconds": 63,
+      "repSeconds": 9,
+      "mirror": false,
+      "mb": 2.58
     },
     "triceps_press": {
       "seconds": 60,
