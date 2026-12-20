@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T14:45:30.360Z",
+  "generated": "2026-12-20T18:45:59.154Z",
   "clips": {
     "ankle_circles": {
       "seconds": 60,
@@ -245,7 +245,7 @@
       "seconds": 64,
       "repSeconds": 8,
       "mirror": true,
-      "mb": 1.09
+      "mb": 1.13
     },
     "tummy_brace": {
       "seconds": 64,
