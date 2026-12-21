@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T21:11:18.931Z",
+  "generated": "2026-12-21T00:39:09.169Z",
   "clips": {
     "ankle_circles": {
       "seconds": 60,
@@ -18,6 +18,24 @@
       "repSeconds": 7,
       "mirror": false,
       "mb": 1.45
+    },
+    "band_out_rotation": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": false,
+      "mb": 1.53
+    },
+    "band_pull_apart": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": false,
+      "mb": 1.91
+    },
+    "band_row": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": false,
+      "mb": 2.37
     },
     "belly_breathing": {
       "seconds": 63,
@@ -90,6 +108,12 @@
       "repSeconds": 6,
       "mirror": false,
       "mb": 1.77
+    },
+    "gas_pedal": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": true,
+      "mb": 1.82
     },
     "glute_bridge": {
       "seconds": 60,
@@ -270,6 +294,12 @@
       "repSeconds": 9,
       "mirror": false,
       "mb": 2.58
+    },
+    "towel_scrunch": {
+      "seconds": 64.80000000000001,
+      "repSeconds": 5.4,
+      "mirror": false,
+      "mb": 2.27
     },
     "triceps_press": {
       "seconds": 60,
