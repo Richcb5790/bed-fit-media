@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T00:39:09.169Z",
+  "generated": "2026-12-21T02:05:27.729Z",
   "clips": {
     "ankle_circles": {
       "seconds": 60,
@@ -84,6 +84,12 @@
       "repSeconds": 8.4,
       "mirror": false,
       "mb": 1.24
+    },
+    "clamshell": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": true,
+      "mb": 1.65
     },
     "count_breathing": {
       "seconds": 63.599999999999994,
@@ -270,6 +276,24 @@
       "repSeconds": 5,
       "mirror": false,
       "mb": 1.26
+    },
+    "side_arm_rotation": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": true,
+      "mb": 1.55
+    },
+    "side_leg_lift": {
+      "seconds": 60,
+      "repSeconds": 6,
+      "mirror": true,
+      "mb": 1.84
+    },
+    "side_thigh_stretch": {
+      "seconds": 64,
+      "repSeconds": 8,
+      "mirror": true,
+      "mb": 1.73
     },
     "snow_angels": {
       "seconds": 64,
